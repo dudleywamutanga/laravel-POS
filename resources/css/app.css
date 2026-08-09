@@ -1,0 +1,63 @@
+@import "bootstrap/dist/css/bootstrap.min.css";
+
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  font-size: 14px;
+  background: #fff;
+  color: gray;
+}
+
+.img {
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+}
+
+.wrapper {
+  width: 100%;
+}
+
+#sidebar {
+  min-width: 260px;
+  max-width: 260px;
+  background: #32373d;
+  color: #fff;
+  transition: all 0.3s;
+  position: relative;
+  min-height: 100vh;
+}
+#sidebar.active {
+  margin-left: -260px;
+}
+#sidebar .user-logo {
+  padding: 25px 0;
+  text-align: center;
+}
+#sidebar .user-logo h3 {
+  color: #fff;
+  font-size: 16px;
+  margin-top: 10px;
+}
+#sidebar ul.components {
+  padding: 0;
+}
+#sidebar ul li a {
+  padding: 14px 25px;
+  display: block;
+  color: rgba(255, 255, 255, 0.7);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  text-decoration: none;
+}
+#sidebar ul li a:hover {
+  color: #fff;
+  background: #2f89fc;
+}
+#sidebar ul li.active > a {
+  background: #2f89fc;
+  color: #fff;
+}
+#content {
+  width: 100%;
+  min-height: 100vh;
+  transition: all 0.3s;
+}
